@@ -1,6 +1,6 @@
 === Kodlo Product Gallery for Elementor ===
 Contributors: kodlo, imaginary222
-Donate link: https://kodlo.dev/
+Donate link: https://github.com/Kodlo-dev/kodlo-product-gallery-for-elementor#donations
 Tags: woocommerce, elementor, grid, slider, product gallery
 Requires at least: 6.6
 Tested up to: 7.1
@@ -100,6 +100,16 @@ SVG attachments accepted by the standard WordPress and Elementor media workflow 
 Deactivation stops the widget and its frontend behavior without deleting Elementor widget settings, attachment Video URLs, variation gallery assignments, or migration progress. Reactivating the plugin restores the configured galleries.
 
 Permanent deletion through the WordPress Plugins screen removes Kodlo's internal migration state, temporary locks, and administrator failure notices. Authored gallery content remains in WordPress post metadata to prevent accidental product-data loss, so reinstalling the plugin can reuse it. Delete that product content separately only when you intentionally no longer need it.
+
+= Donations =
+
+Use the address for the asset and network listed below.
+
+* **USDT (TRC20)** `TZ6pz6UJBqjzQtVLTw4SL2WYQ9owfhAt1H`
+* **USDC (Solana)** `H8tHSrYPjQM4K8S3WaXidM3mekqszUWF4LKXPsFecxvV`
+* **BTC (Bitcoin)** `14hqnFoLyzNnYqf6849HK2mZqhEnLxKWRm`
+* **ZEC (Zcash)** `t1JywZkZjFYwTA6roXhE2EzTAmcUruYHh1L`
+* **ETH (Ethereum)** `0xaa7d6941200262354ea3eb286f8252f646f8e3af`
 
 == Installation ==
 
