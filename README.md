@@ -19,10 +19,12 @@ WordPress 6.6 or later, PHP 8.1 or later, WooCommerce 9.0 or later, and Elemento
 
 ## Installation
 
-1. Activate WooCommerce, Elementor, and Kodlo Product Gallery for Elementor.
-2. Open a WooCommerce product page in Elementor or a Single Product template. Add the **Kodlo Product Gallery** widget in a product context.
-3. Set the grid, slider, breakpoint, and image behavior. Add variation images in the WooCommerce product editor if needed.
-4. Preview a product at multiple viewport sizes and switch between its variations before publishing the layout.
+1. Install and activate WooCommerce and Elementor.
+2. In WordPress, go to **Plugins → Add New Plugin** and search for **Kodlo Product Gallery for Elementor**.
+3. Select **Install Now**, then **Activate**.
+4. Open a WooCommerce product page in Elementor or a Single Product template. Add the **Kodlo Product Gallery** widget in a product context.
+5. Set the grid, slider, breakpoint, and image behavior. Add variation images in the WooCommerce product editor if needed.
+6. Preview a product at multiple viewport sizes and switch between its variations before publishing the layout.
 
 ## Frequently asked questions
 
